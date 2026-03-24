@@ -1,0 +1,12 @@
+Translator axioms removed by simplifying: 0
+0 operators removed
+0 axioms removed
+2 propositions removed
+Translator axioms removed by simplifying: 0
+0 operators removed
+0 axioms removed
+2 propositions removed
+pick b1 r1 l1 (1)
+move r1 l1 l2 (1)
+place b1 r1 l2 (1)
+Remove intermediate file output.sas

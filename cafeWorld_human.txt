@@ -1,0 +1,3 @@
+The robot picks up the food from the counter.
+The robot moves from the counter to the table.
+The robot places the food on the table.

@@ -1,0 +1,3 @@
+pick_food r1 f1 counter (1)
+move r1 counter table (1)
+place_food r1 f1 table (1)

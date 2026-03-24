@@ -1,0 +1,3 @@
+The robot picks up the book from the shelf.
+The robot moves from one location to another.
+The robot places the book at the target location.
